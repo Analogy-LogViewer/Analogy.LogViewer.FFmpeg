@@ -23,7 +23,7 @@ namespace Analogy.LogViewer.FFmpeg.UserControls
             tbStreamCodecLongName.Text = Stream.CodecLongName;
             tbStreamStartTime.Text = Stream.StartTime.ToString();
             tbStreamDimension.Text = $@"{Stream.Height} x {Stream.Width}";
-            tbStreamFrameRate.Text = Stream.FrameRate.ToString();
+            tbStreamFrameRate.Text = Stream.RealFrameRate.ToString();
             tbStreamPixelFormat.Text = Stream.PixelFormat;
         }
     }
